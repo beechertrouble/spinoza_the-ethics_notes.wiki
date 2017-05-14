@@ -1,6 +1,3 @@
-## Axioms
-
-
 **IIA1:**  The `essence` of humankind does not involve necessary existence.  Nature could proceed just as well without the existence of humankind.
 
 
