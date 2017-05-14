@@ -1,5 +1,4 @@
-## Key
-
+# Key
 
 - This guide is meant to provide glosses of and commentary on the Ethics.  Definitions, Axioms, etc. will, for the most part, be re-phrased (and sometimes elucidated) for clarity.  Not every Def, Ax, Post, etc, need necessarily be covered--particularly the demonstrations and corollaries, etc.  Various forms of explicatory commentary will follow.  
 - In the spirit of Spinoza’s project and modern inclusivity, let’s try to depersonalize God by referring to God as _It_, rather than _He_.  
@@ -10,4 +9,9 @@
 > Like this.
 
 
-- Feel free to comment on changes you’d like to make to the styling of this guide at any point.  We can always revise as we go.  You can use the little word bubble button at the top of the page to add meta-commentary.
+- Feel free to comment on changes you’d like to make to the styling of this guide at any point.  We can always revise as we go.  
+
+# Reference 
+- https://help.github.com/articles/working-with-advanced-formatting/
+- https://guides.github.com/features/mastering-markdown/
+
