@@ -1,7 +1,7 @@
 ## Key
 
 
-- This guide is meant to provide glosses of and commentary on Book II of the Ethics.  Definitions, Axioms, etc. will, for the most part, be re-phrased (and sometimes elucidated) for clarity.  Not every Def, Ax, Post, etc, need necessarily be covered--particularly the demonstrations and corollaries, etc.  Various forms of explicatory commentary will follow.  
+- This guide is meant to provide glosses of and commentary on the Ethics.  Definitions, Axioms, etc. will, for the most part, be re-phrased (and sometimes elucidated) for clarity.  Not every Def, Ax, Post, etc, need necessarily be covered--particularly the demonstrations and corollaries, etc.  Various forms of explicatory commentary will follow.  
 - In the spirit of Spinoza’s project and modern inclusivity, let’s try to depersonalize God by referring to God as _It_, rather than _He_.  
 - `Highlighted` words denote key concepts or commentary.
 - Sections preceded by `Why?` address _why_ Spinoza might have been motivated to include a particular definition, axiom, or postulate.  (e.g., Spinoza often seems to include certain points of argument specifically in order to refute what he perceives to be the common misconceptions of the nature of God held by his contemporaries.)
