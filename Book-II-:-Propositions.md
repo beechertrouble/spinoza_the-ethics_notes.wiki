@@ -15,9 +15,8 @@ For the more `reality`/things a thinking thing can think, the more `reality`/per
 God is an extended thing.
 
 `comm`
-```
-@beecher : what the hell is extention in this sense?
-```
+> @beecher : what the hell is extention in this sense?
+
 
 ## **IIP2Dem:**  
 This follows the same line of argument as IIP1, expect through the consideration of the nature of extension, alone.
