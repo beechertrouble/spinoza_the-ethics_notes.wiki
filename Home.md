@@ -96,7 +96,9 @@
 
 
 **IIP1:**  God is a thinking thing. 
+
 **IIP1Dem:**  Singular thoughts, (i.e., modes of Thought), express God's nature in a certain and determinate way.  That is, they express God's nature insofar as It expresses itself in Thought.  All singular thoughts necessarily involve and are conceived through this attribute.  (See IP25C, ID5, and ID6.)
+
 **IIP1Schol:**  For the more `reality`/things a thinking thing can think, the more `reality`/perfection we understand it to contain.  Thus, insofar as we can conceive of an infinite thinking thing by considering the nature of thought alone, Thought, itself, is seen to be one of God's infinite attributes.  (See ID4 and ID6.)
 
 
@@ -104,11 +106,14 @@
 
 
 **IIP2:**  God is an extended thing.
+
 **IIP2Dem:**  This follows the same line of argument as IIP1, expect through the consideration of the nature of extension, alone.
 
 
 **IIP3:**  In God there is necessarily an idea of Its essence and of everything that necessarily follows from that essence.  (`The Idea of God`)
+
 **IIP3Dem:**  For, having the capacity to think infinitely many things in infinitely many modes entails that God can form the idea of Its own essence and all that follows from it.  And whatever is in God's power necessarily exists (**IP35**), so there is necessarily such an idea.
+
 **IIP3Schol:**  Regarding God's power, it is not, as is commonly perceived, Its free will and right over all 'contingent' things.  ('Contingent' in the sense that God could make them otherwise, i.e., other than they are.)  It is not the power of a king.  (Indeed, Spinoza suggests that any such sort of power actually implies a _lack_ of power.)  Rather, God understands itself, and acts/exists out of Its own internal necessity, i.e., as a necessary expression of its inherent nature.  (**IP32C1, IP32C2, IP16, IP34**)  And Its power is nothing more than an Its active essence, as expressed in and through Its attributes.  (That is, insofar as we experience them, through Thinking and Existing.)  
 
 
@@ -117,6 +122,7 @@
 
 
 **IIP4:**  `The Idea of God` must be unique.
+
 **IIP4Dem:**  For God is unique, and comprehends nothing outside Its own attributes and affections.  ("Affections of attributes" here meaning `modes`.)  (**IP30, IP14C1**)
 
 
@@ -124,6 +130,7 @@
 
 
 **IIP5:**  The `formal being` of an idea is caused by God insofar as It is a thinking thing, i.e., under the attribute of Thought.  That is, `ideas` are not caused by external objects/objects in extension, _but only through other (causally prior) modes of thought._
+
 **IIP5Dem:**  It is inherent in the power of God as thinking thing to form an idea of Its essence and all that necessarily follows from it.  (See **IIP3.**)  
 Alternatively:  The `formal being` of an idea is, simply, its existence as a mode of thought.  As a mode of thought, it necessarily expresses in a certain and determinate way God's nature insofar as it is a thinking thing, i.e., insofar as it is considered under the attribute of Thought.  Thus, the `formal being` of an idea is caused by God considered under the attribute of Thought. 
 
@@ -138,7 +145,9 @@ Alternatively:  The `formal being` of an idea is, simply, its existence as a mod
 
 
 **IIP6:**  The modes of each attribute have God for their cause only insofar as It is considered under the attribute of which they are the modes--not under any other attribute.
+
 **IIP6Dem:**  Each attribute is conceived only through itself.  So the modes of that attribute involve the concept of that attribute, alone.  And thus those modes have God as a cause only insofar as it is considered under the attribute in question.  (**IP10, IA4.**)
+
 **IIP6Cor:**  Thus the `formal being` of non-thought modes (i.e., `objects of ideas`) follow and are inferred with the same necessity from their attributes alone as ideas follow from Thought alone.
 
 
@@ -148,7 +157,9 @@ Alternatively:  The `formal being` of an idea is, simply, its existence as a mod
 
 
 **IIP7:**  The order and connection of ideas is the same as the order and connection of things.  ("Parallelism.")
+
 **IIP7Dem:**  The idea of any given effect depends on the knowledge of its cause.  And so each idea of an effect is , just as was the object of which it 
+
 **IIP7Cor:**  God's actual power of thinking is equal to his actual power of existing and acting.  For effects follow only from their causes, and a mode in a given attribute can find its cause only in that attribute.  Thus, all causal relations proceed formally within their own attributes, and the power of existing we see expressed in the extensive causal order is mirrored within the thinking causal order.  
 **IIP7Schol** - The `formal existence` of a thing is the thing as it is in itself, and God is really the cause of the thing as it is in itself, insofar It consists of an infinity of attributes.
 
@@ -205,13 +216,18 @@ Alternatively:  The `formal being` of an idea is, simply, its existence as a mod
 
 
 **IIP10:**  The being of substance does not pertain to the essence of humanity.  Nature could just was well do without us.
+
 **IIP10Dem:**  Singular things can neither be nor be conceived without God, yet God does not pertain to their essences.  This is because essence is what a thing can neither be nor be conceived without, _and vice-versa_.  (**IID2**.)
+
 **IIP10Cor:**  From this it follows that the essence of humanity is constituted by certain modifications of God’s attributes.
+
 **IIP10Dem2:**  Since it doesn’t pertain to the essence of substance, the essence of humanity must therefore be something that is _in_ God, and which can neither be nor be conceived without God.  This describes an attribute or one of its modes, which express God’s nature in a certain and determinate way.  (**IP15, IP25C**.)
 
 
-IIP11:**  The first thing which constitutes the actual being of a human Mind is nothing but the idea of a singular thing which actually exists.  
+**IIP11:**  The first thing which constitutes the actual being of a human Mind is nothing but the idea of a singular thing which actually exists.  
+
 **IIP11Dem:**  The essence of a human mind is (clearly) constituted by certain modeas of thinking.  The _idea_ is prior in nature to all the various modes of thinking (e.g., the affects).  When this primary idea is given, all other thought modes which follow from it must be within the same individual.  And this primary idea must be of a thing which _actually_ exists (because it couldn’t be the idea of something that *doesn’t* exist, nor of something which *necessarily* exists, i.e., the Idea of God).
+
 **IIP11Cor:**  Insofar as God constitutes the human mind: God has an idea when the human mind perceives some thing.  And when God has an idea (as previously defined) _and_ also has the idea of another thing together with the human mind, then the human mind perceives the thing only _partially_ or `inadequately`.  (When God, insofar as It constitutes the human mind, has an idea _and_ when It also has the idea of another thing together with the human mind, then that human mind can be said to perceive the thing only _partially_ or `inadequately`.)
 
 
@@ -224,6 +240,7 @@ IIP11:**  The first thing which constitutes the actual being of a human Mind is 
 
 
 **IIP13:**  The object of the idea constituting the human mind is simply a certain mode of extension.
+
 **IIP13Schol:**  This introduces the concept of `panpsychism` in Spinoza’s ontology.  Everything has, to a certain extent, a ‘mind’--every thing in an attribute has a reflective idea _of_ it.  However, different bodies have different _types_ of minds, with differing capacities.  
 
 
