@@ -1,7 +1,7 @@
 # **IIP1:**  
 God is a thinking thing. 
 
-### **IIP1Dem:**  
+## **IIP1Dem:**  
 Singular thoughts, (i.e., modes of Thought), express God's nature in a certain and determinate way.  That is, they express God's nature insofar as It expresses itself in Thought.  All singular thoughts necessarily involve and are conceived through this attribute.  (See IP25C, ID5, and ID6.)
 
 ## **IIP1Schol:**  
